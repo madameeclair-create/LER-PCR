@@ -1,0 +1,6 @@
+# User-space packages for the core matcher. Install the CUDA stack separately.
+-r requirements.txt
+open3d>=0.18
+einops>=0.6
+matplotlib>=3.7
+# See docs/reproduction.md for PyTorch, PyTorch3D and MinkowskiEngine.

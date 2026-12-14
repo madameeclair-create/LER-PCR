@@ -1,0 +1,11 @@
+--- a/geotransformer/modules/geotransformer/superpoint_matching.py
++++ b/geotransformer/modules/geotransformer/superpoint_matching.py
+@@ -10,7 +10,7 @@
+         self.num_correspondences = num_correspondences
+         self.dual_normalization = dual_normalization
+ 
+-    def forward(self, ref_feats, src_feats, ref_masks=None, src_masks=None, , laplace_mask=None):
++    def forward(self, ref_feats, src_feats, ref_masks=None, src_masks=None, laplace_mask=None):
+         r"""Extract superpoint correspondences.
+ 
+         Args:

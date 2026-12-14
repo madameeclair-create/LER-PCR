@@ -1,0 +1,26 @@
+{
+  "MAC": {
+    "commit": "b0d19635c4c9d69399397495d02422eda94248c2",
+    "url": "https://github.com/zhangxy0517/3D-Registration-with-Maximal-Cliques.git",
+    "sha256": "297ea3a5b6aff7b93f220e1a5995cfbc56399ee7ed9dd2af9d49fa13eb89c614",
+    "path": "snapshots/3D-Registration-with-Maximal-Cliques-b0d19635c4c9d69399397495d02422eda94248c2"
+  },
+  "SC2PCR": {
+    "commit": "19961eae0a4789442652bfd681589115dc6f0570",
+    "url": "https://github.com/ZhiChen902/SC2-PCR.git",
+    "sha256": "8890e826b248ac20db2405d02480c2d9b9919feddefa34aa2bc0abae967baf2f",
+    "path": "snapshots/SC2-PCR-19961eae0a4789442652bfd681589115dc6f0570"
+  },
+  "TEASER": {
+    "commit": "52a9c52ee7d4c838c5e8a75458c33178be5bfb70",
+    "url": "https://github.com/MIT-SPARK/TEASER-plusplus.git",
+    "sha256": "4f6b86fe47521b929113427de036a8f2219e52277aef02414926d274a39c1b88",
+    "path": "snapshots/TEASER-plusplus-52a9c52ee7d4c838c5e8a75458c33178be5bfb70"
+  },
+  "GeoTransformer": {
+    "commit": "e7a135af4c318ff3b8d7f6c963df094d7e4ea540",
+    "url": "https://github.com/qinzheng93/GeoTransformer.git",
+    "sha256": "0b2c63d4f265f83dcc0a5f8b7ec1b0f1327ed15998e5503ee8dc7e5357f7dd9a",
+    "path": "snapshots/GeoTransformer-e7a135af4c318ff3b8d7f6c963df094d7e4ea540"
+  }
+}

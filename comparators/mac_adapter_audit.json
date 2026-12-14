@@ -1,0 +1,22 @@
+{
+  "source": {
+    "commit": "b0d19635c4c9d69399397495d02422eda94248c2",
+    "url": "https://github.com/zhangxy0517/3D-Registration-with-Maximal-Cliques.git",
+    "sha256": "297ea3a5b6aff7b93f220e1a5995cfbc56399ee7ed9dd2af9d49fa13eb89c614",
+    "path": "snapshots/3D-Registration-with-Maximal-Cliques-b0d19635c4c9d69399397495d02422eda94248c2"
+  },
+  "source_sha256": "1ec2ecf70a83691e78937ea9287112e4602ef78c7e62046b79f149301ddd18a3",
+  "label": "MAC official basic Python integration, not full Linux C++",
+  "mechanical_demo_repairs": [
+    "Discard sentinel -1 only if present; keep deterministic clique order",
+    "Do not skip a valid sole clique-size group",
+    "Skip empty clique-size groups instead of indexing an empty list"
+  ],
+  "ground_truth_read_by_solver": false,
+  "refinement": "Always official post_refinement, 20 iterations; no GT-conditioned acceptance",
+  "FCG_sigma": 0.1,
+  "FCG_threshold": 0.99,
+  "clique_min": 3,
+  "score": "MAE",
+  "exact_native_loop_acceleration": true
+}

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite this software with the version or commit used in your experiments."
+type: software
+title: "Background Pose Recovery in 3D Scan Registration Under Local Rigid Motion"
+authors:
+  - family-names: Wang
+    given-names: Juan
+  - family-names: Zhang
+    given-names: Yiming
+  - family-names: Wu
+    given-names: Minghu
+  - family-names: Zhao
+    given-names: Nan
+  - family-names: Song
+    given-names: Haina
+  - family-names: Guo
+    given-names: Liquan
+license: MIT
+keywords:
+  - 3D point cloud registration
+  - background pose recovery
+  - local rigid motion
+  - regional support

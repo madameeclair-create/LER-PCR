@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "inputs": [
+    {
+      "dataset": "3DMatch",
+      "index": 0,
+      "cliques": 16798,
+      "bitwise_pose_equal": true,
+      "reference_s": 0.37784812199970474,
+      "accelerated_s": 0.07374953099861159
+    },
+    {
+      "dataset": "3DMatch",
+      "index": 1,
+      "cliques": 18237,
+      "bitwise_pose_equal": true,
+      "reference_s": 0.2776253939991875,
+      "accelerated_s": 0.07618133899813984
+    },
+    {
+      "dataset": "3DMatch",
+      "index": 2,
+      "cliques": 31676,
+      "bitwise_pose_equal": true,
+      "reference_s": 0.7924561769978027,
+      "accelerated_s": 0.15923245399972075
+    },
+    {
+      "dataset": "3DMatch",
+      "index": 99,
+      "cliques": 643,
+      "bitwise_pose_equal": true,
+      "reference_s": 0.017177090998302447,
+      "accelerated_s": 0.010990671999024926
+    },
+    {
+      "dataset": "3DMatch",
+      "index": 499,
+      "cliques": 54,
+      "bitwise_pose_equal": true,
+      "reference_s": 0.005249289999483153,
+      "accelerated_s": 0.004509669000981376
+    },
+    {
+      "dataset": "3DMatch",
+      "index": 599,
+      "cliques": 10,
+      "bitwise_pose_equal": true,
+      "reference_s": 0.002728178002143977,
+      "accelerated_s": 0.0022717940009897575
+    },
+    {
+      "dataset": "3DLoMatch",
+      "index": 0,
+      "cliques": 1216,
+      "bitwise_pose_equal": true,
+      "reference_s": 0.020564075999573106,
+      "accelerated_s": 0.012685087996942457
+    },
+    {
+      "dataset": "3DLoMatch",
+      "index": 1,
+      "cliques": 13,
+      "bitwise_pose_equal": true,
+      "reference_s": 0.0027577100008784328,
+      "accelerated_s": 0.002464184999553254
+    }
+  ],
+  "all_selected_cliques_and_final_poses_identical": true
+}
