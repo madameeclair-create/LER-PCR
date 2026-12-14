@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.pkl binary
+*.ply binary
+*.pt binary
+*.tar binary
+*.npz binary
+*.png binary
+*.jpg binary
+*.pdf binary
+*.zip binary
