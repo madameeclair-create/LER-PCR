@@ -1,10 +1,28 @@
-# Background Pose Recovery in 3D Scan Registration Under Local Rigid Motion
+# Local erasure and rematching for background pose recovery in point cloud registration
 
 [中文说明](README.zh-CN.md) · [Reproduction guide](docs/reproduction.md) · [Checkpoints](CHECKPOINTS.md) · [Third-party software](THIRD_PARTY.md)
 
-Juan Wang, Yiming Zhang, Minghu Wu, Nan Zhao, Haina Song, and Liquan Guo
+Manuscript authors — Minghu Wu, Yiming Zhang, Juan Wang, Nan Zhao, Haina Song, and Liquan Guo
 
-An object can move between scans while the room stays fixed. This project estimates the source-to-reference transform of the static background. It checks an initial CAST pose against both full scans. If support is weak, it removes one source neighborhood at a time and runs up to six additional fits with the same weights. A replacement must recur across trials and improve support in multiple regions on both sides.
+LER-PCR stands for local erasure and rematching for point cloud registration. An object can move between scans while the room stays fixed. This project estimates the source-to-reference transform of the static background. It checks an initial CAST pose against both full scans. If support is weak, it removes one source neighborhood at a time and runs up to six additional fits with the same weights. A replacement must recur across trials and improve support in multiple regions on both sides.
+
+
+## Numerical checks for the manuscript
+
+Use [the numerical archive](reproduction/README.md) for Tables 1–4 and S1–S6. The paired joint success test and the benchmark recall test are separate endpoints. The benchmark command reads the archived errors using the Python standard library. It reports the static indoor and HybridMatch rows of Table 4 and the separate analysis on translated inputs.
+
+~~~sh
+python tools/benchmark_recall.py
+python -m pip install -r reproduction/requirements.txt
+python reproduction/verify.py
+python reproduction/replay.py > results.json
+python reproduction/figures.py
+~~~
+
+To score new default runs, pass all JSONL shards from one method and one full cohort, for example python tools/benchmark_recall.py --cohort indoor outputs/recovery.jsonl. Use --cohort hybrid for the 4,000 HybridMatch inputs. The indoor cohort must contain all 21,035 indoor observations, including the original and deletion controls. Only static pairs and controlled translations enter the benchmark recall summary.
+
+The numerical replay uses the recorded matcher outputs. See [CITATION.cff](CITATION.cff) for the project title and author order.
+
 
 ## Start on a CPU
 

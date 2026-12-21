@@ -1,14 +1,15 @@
 cff-version: 1.2.0
 message: "Please cite this software with the version or commit used in your experiments."
 type: software
-title: "Background Pose Recovery in 3D Scan Registration Under Local Rigid Motion"
+title: "Local erasure and rematching for background pose recovery in point cloud registration"
+repository-code: "https://github.com/madameeclair-create/LER-PCR"
 authors:
-  - family-names: Wang
-    given-names: Juan
-  - family-names: Zhang
-    given-names: Yiming
   - family-names: Wu
     given-names: Minghu
+  - family-names: Zhang
+    given-names: Yiming
+  - family-names: Wang
+    given-names: Juan
   - family-names: Zhao
     given-names: Nan
   - family-names: Song

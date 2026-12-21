@@ -1,8 +1,21 @@
-# 局部刚体运动下的三维扫描配准与背景位姿恢复
+# 点云配准中基于局部擦除和重新匹配的背景位姿恢复
 
 [English](README.md)　[模型权重](CHECKPOINTS.md)　[完整复现流程](docs/reproduction.md)
 
-当两次扫描之间有物体移动时，配准算法可能对齐移动物体，导致固定背景错位。本项目先评估整幅点云对初始位姿的支持程度。支持较弱时，算法依次移除六个局部邻域并重新配准。只有多个试验给出相近的候选位姿，且在完整源点云与参考点云的多个区域均有改善时，才替换初始位姿。
+论文作者顺序为 Minghu Wu, Yiming Zhang, Juan Wang, Nan Zhao, Haina Song, and Liquan Guo。引用信息见 [CITATION.cff](CITATION.cff)。
+
+LER-PCR 采用局部擦除和重新匹配来恢复静态背景位姿。当两次扫描之间有物体移动时，配准算法可能对齐移动物体，导致固定背景错位。本项目先评估整幅点云对初始位姿的支持程度。支持较弱时，算法依次移除六个局部邻域并重新配准。只有多个试验给出相近的候选位姿，且在完整源点云与参考点云的多个区域均有改善时，才替换初始位姿。
+
+## 核对论文中的两种评测指标
+
+先运行 python tools/benchmark_recall.py 复算表 4 和平移条件下的基准召回率。表 1 的旋转和平移联合成功率由另一个脚本计算。解压后在项目根目录执行下列命令即可复算表格和五张统计图，无需显卡。数据表字段和各次运行的差异见 [复现说明](reproduction/README.md)。
+
+~~~sh
+python -m pip install -r reproduction/requirements.txt
+python reproduction/verify.py
+python reproduction/replay.py > results.json
+python reproduction/figures.py
+~~~
 
 ## 无显卡、无数据集也能完成的检查
 

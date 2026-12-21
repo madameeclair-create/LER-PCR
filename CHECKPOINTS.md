@@ -4,7 +4,7 @@ The source archive contains no checkpoints. The CPU examples and the archived sc
 
 | Task | File | Source |
 | --- | --- | --- |
-| Background recovery and the same-weights comparison | `augmented_cast.pt` | Fine-tuned model distributed separately from the source tree. See the release assets for the revision you use. |
+| Background recovery and the same-weights comparison | `augmented_cast.pt` | Author-supplied file, separate from this source archive. Verify its digest against config/checkpoints.sha256. |
 | Training, original CAST and shared-correspondence comparisons | `cast_initial.pth.tar` | [CASTv2 release v1.0.0](https://github.com/RenlangHuang/CASTv2/releases/tag/v1.0.0) |
 | Independent GeoTransformer comparison | `geotransformer.pth.tar` | [GeoTransformer](https://github.com/qinzheng93/GeoTransformer) |
 | Independent HybridReg comparison | `best.pth.tar` | [HybridReg](https://github.com/mapledky/HybridReg_PyTorch) |
