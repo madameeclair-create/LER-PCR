@@ -1,0 +1,711 @@
+{
+  "T1 3DMatch baseline": [
+    2558,
+    90.59515542354767,
+    90.88685302315172,
+    0.29169759960405806,
+    0.0,
+    0.8472531551596152,
+    3,
+    0
+  ],
+  "T1 3DMatch drop_region_25": [
+    2558,
+    88.46932486487891,
+    88.59142498697904,
+    0.12210012210012167,
+    0.0,
+    0.282356532356534,
+    5,
+    1
+  ],
+  "T1 3DMatch local_motion_25": [
+    2558,
+    81.35850547131382,
+    82.10479898323956,
+    0.7462935119257388,
+    0.4040966894740521,
+    1.0600248807796024,
+    28,
+    3
+  ],
+  "Translated RR 3DMatch": [
+    84.2932710811015,
+    84.90752943740715
+  ],
+  "LOSO range 3DMatch": [
+    0.6620064571547094,
+    0.8529068707722729
+  ],
+  "Seed gains 3DMatch": [
+    0.7146165934563555,
+    0.7779704303951149
+  ],
+  "S5 3DMatch rotation within": [
+    195,
+    25,
+    12.820512820512821
+  ],
+  "S5 3DMatch rotation outside": [
+    207,
+    3,
+    1.4492753623188406
+  ],
+  "S1 3DMatch": [
+    2145,
+    169,
+    11,
+    233
+  ],
+  "T4 3DMatch": [
+    93.14547490441511,
+    93.14547490441511
+  ],
+  "T4 counts 3DMatch": [
+    1208,
+    1208,
+    0,
+    0
+  ],
+  "Searches 3DMatch": [
+    423,
+    256,
+    105
+  ],
+  "T1 3DLoMatch baseline": [
+    3452,
+    66.64213423517877,
+    66.76127167625198,
+    0.11913744107319868,
+    -0.332413644750587,
+    0.5023368504833936,
+    15,
+    6
+  ],
+  "T1 3DLoMatch drop_region_25": [
+    3452,
+    56.64677537115515,
+    56.743665943438394,
+    0.09689057228324582,
+    -0.10548523206750993,
+    0.288872629676586,
+    12,
+    7
+  ],
+  "T1 3DLoMatch local_motion_25": [
+    3452,
+    53.54359465260892,
+    53.883238901136316,
+    0.3396442485273967,
+    0.11194724439130978,
+    0.54977402515721,
+    22,
+    11
+  ],
+  "Translated RR 3DLoMatch": [
+    63.21157444885245,
+    63.3453328412372
+  ],
+  "LOSO range 3DLoMatch": [
+    0.28464518672282174,
+    0.42033988763491487
+  ],
+  "Seed gains 3DLoMatch": [
+    0.5179153868466955,
+    0.1613731102081104
+  ],
+  "S5 3DLoMatch rotation within": [
+    363,
+    8,
+    2.203856749311295
+  ],
+  "S5 3DLoMatch rotation outside": [
+    1138,
+    14,
+    1.2302284710017575
+  ],
+  "S1 3DLoMatch": [
+    1849,
+    219,
+    102,
+    1282
+  ],
+  "T4 3DLoMatch": [
+    76.78958881592114,
+    76.41096900956572
+  ],
+  "T4 counts 3DLoMatch": [
+    1342,
+    1337,
+    3,
+    8
+  ],
+  "Searches 3DLoMatch": [
+    2591,
+    1355,
+    243
+  ],
+  "T4 animated": [
+    31.05,
+    32.2,
+    83.45
+  ],
+  "T4 rigid_control": [
+    94.4,
+    94.6,
+    95.4
+  ],
+  "T2 initial": [
+    104,
+    94,
+    87,
+    285
+  ],
+  "T2 SC2PCR": [
+    102,
+    93,
+    87,
+    282
+  ],
+  "T2 TEASER": [
+    98,
+    90,
+    83,
+    271
+  ],
+  "T2 MAC_linux": [
+    102,
+    90,
+    88,
+    280
+  ],
+  "T2 MAC_basic": [
+    103,
+    94,
+    88,
+    285
+  ],
+  "T2 GeoTransformer": [
+    100,
+    88,
+    85,
+    273
+  ],
+  "T2 tuned": [
+    106,
+    97,
+    88,
+    291
+  ],
+  "T2 LER-PCR": [
+    107,
+    97,
+    89,
+    293
+  ],
+  "T3 trimmed all": [
+    293,
+    3,
+    90,
+    4,
+    3,
+    0
+  ],
+  "T3 trimmed omit trigger": [
+    294,
+    4,
+    91,
+    5,
+    4,
+    0
+  ],
+  "T3 trimmed omit change": [
+    295,
+    5,
+    92,
+    13,
+    6,
+    1
+  ],
+  "T3 trimmed omit recurrence": [
+    291,
+    1,
+    89,
+    12,
+    3,
+    2
+  ],
+  "T3 trimmed omit cells": [
+    293,
+    3,
+    90,
+    4,
+    3,
+    0
+  ],
+  "T3 trimmed omit margin": [
+    291,
+    1,
+    89,
+    14,
+    4,
+    3
+  ],
+  "T3 raw all": [
+    292,
+    2,
+    90,
+    6,
+    3,
+    1
+  ],
+  "T3 raw omit recurrence": [
+    289,
+    -1,
+    88,
+    17,
+    3,
+    4
+  ],
+  "Run differences": {
+    "17329": [
+      1,
+      0,
+      1
+    ],
+    "9843": [
+      0,
+      1,
+      1
+    ]
+  },
+  "Sides source-only": [
+    291,
+    294,
+    3,
+    0
+  ],
+  "Sides reference-only": [
+    291,
+    294,
+    3,
+    0
+  ],
+  "Sides spatial-18-6": [
+    291,
+    294,
+    3,
+    0
+  ],
+  "Support sensitivity": [
+    291,
+    292,
+    293,
+    294,
+    294
+  ],
+  "Margin sensitivity": [
+    [
+      292,
+      2,
+      90,
+      7,
+      3,
+      1
+    ],
+    [
+      293,
+      3,
+      90,
+      4,
+      3,
+      0
+    ],
+    [
+      293,
+      3,
+      90,
+      4,
+      3,
+      0
+    ],
+    [
+      293,
+      3,
+      90,
+      4,
+      3,
+      0
+    ],
+    [
+      293,
+      3,
+      90,
+      4,
+      3,
+      0
+    ]
+  ],
+  "S2 spatial-12-6": [
+    324,
+    93,
+    89
+  ],
+  "S2 spatial-18-2": [
+    108,
+    90,
+    88
+  ],
+  "S2 spatial-18-4": [
+    216,
+    93,
+    88
+  ],
+  "S2 spatial-18-6": [
+    324,
+    94,
+    90
+  ],
+  "S2 spatial-24-6": [
+    324,
+    96,
+    88
+  ],
+  "S2 uniform-18-6": [
+    324,
+    93,
+    88
+  ],
+  "Center coverage gain": [
+    32.39210790294157,
+    29.44483894571135,
+    37.3457522443458
+  ],
+  "S3/S4 d30 3DLoMatch tuned": [
+    35,
+    35
+  ],
+  "S3/S4 d30 3DMatch tuned": [
+    54,
+    55
+  ],
+  "S3/S4 d60 3DLoMatch tuned": [
+    36,
+    37
+  ],
+  "S3/S4 d60 3DMatch tuned": [
+    52,
+    53
+  ],
+  "S3/S4 d90 3DLoMatch tuned": [
+    35,
+    35
+  ],
+  "S3/S4 d90 3DMatch tuned": [
+    53,
+    54
+  ],
+  "S3/S4 r15 3DLoMatch tuned": [
+    40,
+    40
+  ],
+  "S3/S4 r15 3DMatch tuned": [
+    56,
+    56
+  ],
+  "S3/S4 r30 3DLoMatch tuned": [
+    37,
+    37
+  ],
+  "S3/S4 r30 3DMatch tuned": [
+    56,
+    57
+  ],
+  "S3/S4 mixed 3DLoMatch tuned": [
+    36,
+    36
+  ],
+  "S3/S4 mixed 3DMatch tuned": [
+    53,
+    54
+  ],
+  "S3/S4 r15 3DLoMatch GeoTransformer": [
+    33
+  ],
+  "S3/S4 r15 3DMatch GeoTransformer": [
+    52
+  ],
+  "S3/S4 mixed 3DLoMatch GeoTransformer": [
+    32
+  ],
+  "S3/S4 mixed 3DMatch GeoTransformer": [
+    53
+  ],
+  "S3/S4 r30 3DLoMatch GeoTransformer": [
+    31
+  ],
+  "S3/S4 r30 3DMatch GeoTransformer": [
+    52
+  ],
+  "S3/S4 r15 3DLoMatch MAC_basic": [
+    38
+  ],
+  "S3/S4 r15 3DMatch MAC_basic": [
+    56
+  ],
+  "S3/S4 mixed 3DLoMatch MAC_basic": [
+    35
+  ],
+  "S3/S4 mixed 3DMatch MAC_basic": [
+    53
+  ],
+  "S3/S4 r30 3DLoMatch MAC_basic": [
+    38
+  ],
+  "S3/S4 r30 3DMatch MAC_basic": [
+    57
+  ],
+  "S3/S4 r15 3DLoMatch MAC_linux": [
+    35
+  ],
+  "S3/S4 r15 3DMatch MAC_linux": [
+    54
+  ],
+  "S3/S4 mixed 3DLoMatch MAC_linux": [
+    33
+  ],
+  "S3/S4 mixed 3DMatch MAC_linux": [
+    53
+  ],
+  "S3/S4 r30 3DLoMatch MAC_linux": [
+    36
+  ],
+  "S3/S4 r30 3DMatch MAC_linux": [
+    56
+  ],
+  "S3/S4 r15 3DLoMatch SC2PCR": [
+    37
+  ],
+  "S3/S4 r15 3DMatch SC2PCR": [
+    55
+  ],
+  "S3/S4 mixed 3DLoMatch SC2PCR": [
+    35
+  ],
+  "S3/S4 mixed 3DMatch SC2PCR": [
+    54
+  ],
+  "S3/S4 r30 3DLoMatch SC2PCR": [
+    35
+  ],
+  "S3/S4 r30 3DMatch SC2PCR": [
+    58
+  ],
+  "S3/S4 r15 3DLoMatch TEASER": [
+    37
+  ],
+  "S3/S4 r15 3DMatch TEASER": [
+    54
+  ],
+  "S3/S4 mixed 3DLoMatch TEASER": [
+    33
+  ],
+  "S3/S4 mixed 3DMatch TEASER": [
+    52
+  ],
+  "S3/S4 r30 3DLoMatch TEASER": [
+    35
+  ],
+  "S3/S4 r30 3DMatch TEASER": [
+    57
+  ],
+  "S3/S4 r15 3DLoMatch initial": [
+    40
+  ],
+  "S3/S4 r15 3DMatch initial": [
+    53
+  ],
+  "S3/S4 mixed 3DLoMatch initial": [
+    38
+  ],
+  "S3/S4 mixed 3DMatch initial": [
+    53
+  ],
+  "S3/S4 r30 3DLoMatch initial": [
+    41
+  ],
+  "S3/S4 r30 3DMatch initial": [
+    58
+  ],
+  "Latency medians and P95 ms": [
+    [
+      203.7230026908219,
+      296.1506254505366
+    ],
+    [
+      263.1329208146781,
+      1759.6510029397905
+    ]
+  ],
+  "Triggered cases": 7359,
+  "T3 initial": [
+    290,
+    0,
+    88,
+    0,
+    0,
+    0
+  ],
+  "S6 rows": {
+    "Table 2": [
+      291,
+      293,
+      88,
+      89
+    ],
+    "Table 3": [
+      290,
+      293,
+      88,
+      90
+    ],
+    "Sides": [
+      291,
+      294,
+      88,
+      90
+    ]
+  },
+  "Released erasure": [
+    87,
+    88,
+    1,
+    0
+  ],
+  "Training summaries": [
+    {
+      "setting": "released",
+      "3DMatch_static_RR_pct": "94.48971364065704",
+      "3DLoMatch_static_RR_pct": "76.63100002559291",
+      "3DMatch_delete_bg_pct": "87.7728429705307",
+      "3DMatch_move_bg_pct": "83.23715184443427",
+      "3DLoMatch_delete_bg_pct": "56.800061757765675",
+      "3DLoMatch_move_bg_pct": "54.90260475328047"
+    },
+    {
+      "setting": "three_view",
+      "3DMatch_static_RR_pct": "94.17300929776243",
+      "3DLoMatch_static_RR_pct": "76.67847376034955",
+      "3DMatch_delete_bg_pct": "89.02745042610363",
+      "3DMatch_move_bg_pct": "83.40461823303671",
+      "3DLoMatch_delete_bg_pct": "56.218754056599664",
+      "3DLoMatch_move_bg_pct": "54.14471987928998"
+    },
+    {
+      "setting": "change_pp",
+      "3DMatch_static_RR_pct": "-0.31670434289461014",
+      "3DLoMatch_static_RR_pct": "0.04747373475663608",
+      "3DMatch_delete_bg_pct": "1.2546074555729234",
+      "3DMatch_move_bg_pct": "0.167466388602449",
+      "3DLoMatch_delete_bg_pct": "-0.5813077011660113",
+      "3DLoMatch_move_bg_pct": "-0.7578848739904913"
+    }
+  ],
+  "Competing pose summaries": {
+    "3DLoMatch": {
+      "30": {
+        "initial_failures": 29,
+        "rotation_outside": 20,
+        "near_object": 6,
+        "other_translation": 3,
+        "recovered_near_object": 0
+      },
+      "60": {
+        "initial_failures": 28,
+        "rotation_outside": 17,
+        "near_object": 7,
+        "other_translation": 4,
+        "recovered_near_object": 1
+      },
+      "90": {
+        "initial_failures": 29,
+        "rotation_outside": 20,
+        "near_object": 6,
+        "other_translation": 3,
+        "recovered_near_object": 0
+      }
+    },
+    "3DMatch": {
+      "30": {
+        "initial_failures": 10,
+        "rotation_outside": 8,
+        "near_object": 0,
+        "other_translation": 2,
+        "recovered_near_object": 0
+      },
+      "60": {
+        "initial_failures": 12,
+        "rotation_outside": 9,
+        "near_object": 1,
+        "other_translation": 2,
+        "recovered_near_object": 0
+      },
+      "90": {
+        "initial_failures": 11,
+        "rotation_outside": 8,
+        "near_object": 1,
+        "other_translation": 2,
+        "recovered_near_object": 0
+      }
+    }
+  },
+  "T3 recoverable paths": {
+    "ineligible": 8,
+    "recovered": 3,
+    "untriggered": 4,
+    "margin or ranking": 1
+  },
+  "Eligible before two cells, excluded, excluded above cutoff": [
+    35,
+    5,
+    0
+  ],
+  "Extra passes by suite": {
+    "static": 2.0086522462562395,
+    "dynamic": 2.44891846921797,
+    "HybridMatch": 2.781
+  },
+  "Replacements 3DMatch": [
+    44,
+    35,
+    0.4542077171685102,
+    1.1369050261854579,
+    0.7268986497074366,
+    0.45705536303811006
+  ],
+  "Saved passes percent 3DMatch": 83.46364347146208,
+  "Replacements 3DLoMatch": [
+    72,
+    42,
+    0.1510269501993276,
+    2.350698854849499,
+    0.863274951154987,
+    0.8813509908716582
+  ],
+  "Saved passes percent 3DLoMatch": 24.942062572421786,
+  "Centers spatial-18-6": [
+    0.9306674824539236,
+    0.5967802810358843,
+    324,
+    95,
+    90
+  ],
+  "Centers core-18-6": [
+    0.5567571587917726,
+    0.395832841396152,
+    324,
+    94,
+    89
+  ],
+  "Center coverage improvements": 120
+}
