@@ -1,0 +1,20 @@
+{
+  "primary": "translation-recovery",
+  "threshold": 0.01,
+  "maximum_native_support": 0.18,
+  "maximum_rotation_change_deg": 15,
+  "minimum_translation_change_m": 0.2,
+  "minimum_consistent_trials": 2,
+  "minimum_bilateral_region_witnesses": 2,
+  "seed": 261125,
+  "conditions": [
+    "baseline",
+    "drop_region_25",
+    "local_motion_25"
+  ],
+  "parents_per_dataset_scene": 8,
+  "points_removed_per_trial": 0.18,
+  "trials": 6,
+  "endpoint": "5deg and 0.2m, paired rescues and regressions",
+  "notes": "Thresholds selected with previous experiments as exploratory evidence. New parent pairs in the same eight official scenes. Fixed before new result generation."
+}

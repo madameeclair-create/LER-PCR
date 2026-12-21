@@ -1,0 +1,48 @@
+{
+  "3DLoMatch": {
+    "30": {
+      "initial_failures": 29,
+      "rotation_outside": 20,
+      "near_object": 6,
+      "other_translation": 3,
+      "recovered_near_object": 0
+    },
+    "60": {
+      "initial_failures": 28,
+      "rotation_outside": 17,
+      "near_object": 7,
+      "other_translation": 4,
+      "recovered_near_object": 1
+    },
+    "90": {
+      "initial_failures": 29,
+      "rotation_outside": 20,
+      "near_object": 6,
+      "other_translation": 3,
+      "recovered_near_object": 0
+    }
+  },
+  "3DMatch": {
+    "30": {
+      "initial_failures": 10,
+      "rotation_outside": 8,
+      "near_object": 0,
+      "other_translation": 2,
+      "recovered_near_object": 0
+    },
+    "60": {
+      "initial_failures": 12,
+      "rotation_outside": 9,
+      "near_object": 1,
+      "other_translation": 2,
+      "recovered_near_object": 0
+    },
+    "90": {
+      "initial_failures": 11,
+      "rotation_outside": 8,
+      "near_object": 1,
+      "other_translation": 2,
+      "recovered_near_object": 0
+    }
+  }
+}
