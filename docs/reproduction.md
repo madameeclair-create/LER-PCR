@@ -1,5 +1,8 @@
 # Reproducing the experiments
 
+For the archived error tables, candidate replay and statistical figures, see the [numerical archive](../reproduction/README.md). Run python tools/benchmark_recall.py from the repository root for the benchmark criterion in Section 5.7. The standard protocol command reports joint success.
+
+
 Run the commands from the repository root in a Linux shell. Use a new output directory for each protocol. The [reference measurements](../benchmarks/README.md) are sufficient for a CPU-only audit.
 
 ## Environment
